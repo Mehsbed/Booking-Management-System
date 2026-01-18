@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+storage/logs/*.log
+
+# Cache
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+bootstrap/cache/*
+
+# Build
+.next/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Laravel specific
+/public/storage
+/storage/*.key
+.phpunit.result.cache
+
+# Testing
+coverage/
+.nyc_output/
+
+# Media files (if not needed)
+*.mp4
+*.avi
+*.mov
+
+# PDFs (if not needed)
+*.pdf
+
+# Legacy code (if not needed)
+backend/legacy/
+
